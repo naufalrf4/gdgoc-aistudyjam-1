@@ -1,0 +1,12 @@
+authentication:
+  required: false
+  
+authorization:
+  model: none
+
+data_protection:
+  api_keys_server_only: true
+  no_message_logging: true
+  
+compliance:
+  note: "Demo app - no gdpr/compliance requirements"

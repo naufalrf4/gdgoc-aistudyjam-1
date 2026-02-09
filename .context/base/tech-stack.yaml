@@ -1,0 +1,21 @@
+framework: nextjs-16-app-router
+runtime: nodejs-lts
+language: typescript-strict
+
+styling:
+  - tailwindcss
+  - shadcn-ui
+
+validation:
+  - zod
+
+state_management:
+  - react-hooks (useState, useReducer for chat state)
+
+package_manager: yarn
+
+api_client:
+  - fetch (native)
+
+environment:
+  - dotenv (built-in Next.js support)

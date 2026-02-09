@@ -1,0 +1,9 @@
+strategy:
+  unit: optional (not required for demo)
+  integration: optional
+  e2e: optional
+
+coverage:
+  minimum_percent: 0
+
+note: "This is a teaching demo. Automated testing is skipped to focus on architecture and code structure."

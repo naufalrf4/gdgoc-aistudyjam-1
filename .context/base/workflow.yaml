@@ -1,0 +1,9 @@
+branches:
+  main: production_and_development
+
+process:
+  - direct_commit_to_main (for demo simplicity)
+  - feature_branch_optional
+
+release:
+  - continuous_deployment (vercel/netlify ready)

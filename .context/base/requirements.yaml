@@ -1,0 +1,21 @@
+functional:
+  - user can send text messages to the assistant
+  - user can select an AI provider (mock, openai, gemini, deepseek)
+  - user can configure the system prompt (optional)
+  - system displays assistant responses in a chat bubble interface
+  - system indicates loading state during API processing
+  - system handles errors gracefully (invalid keys, timeouts, bad requests)
+  - mock provider MUST always work and return a valid response
+  - system defaults to mock provider if selected provider is not configured
+
+non_functional:
+  - performance: mock provider simulates 300-800ms latency for realism
+  - security: API keys stored only on server (env vars)
+  - reliability: robust fallback to mock provider if real provider fails (optional demo feature)
+  - usability: auto-scroll to latest message
+
+non_goals:
+  - real-time streaming responses
+  - saving chat history to database
+  - user authentication or accounts
+  - markdown rendering (keep text simple for phase 1, optional phase 2)

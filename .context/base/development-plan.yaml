@@ -1,0 +1,24 @@
+phases:
+  - name: foundation
+    description: "Setup project structure, context, and types"
+    tasks:
+      - create_context_files
+      - setup_src_directory
+      - define_typescript_interfaces
+      - configure_environment_variables
+
+  - name: backend
+    description: "Implement API and Provider System"
+    tasks:
+      - implement_mock_provider
+      - implement_provider_router
+      - implement_placeholder_providers
+      - create_api_route_with_validation
+
+  - name: frontend
+    description: "Build Chat UI"
+    tasks:
+      - create_ui_components
+      - build_chat_page
+      - integrate_api_client
+      - polish_styling
